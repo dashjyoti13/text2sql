@@ -56,10 +56,12 @@ Requires a Snowflake account with the retail sample schema loaded
 ## Project status
 
 Working prototype validating the core generation-and-safety loop against a synthetic
-retail dataset (customers, products, orders, order_items — ~20K rows). Not yet built:
-schema retrieval for large schemas (RAG — in progress as a follow-on project),
-role-scoped execution, and production observability. See the Solution Design Document
-for the full production architecture.
+retail dataset (customers, products, orders, order_items — ~20K rows). Schema retrieval
+for larger schemas is built as a follow-on project:
+[RAG_schema_Retrieval](https://github.com/dashjyoti13/RAG_schema_Retrieval) — replaces
+the full-schema-dump approach here with retrieval over a curated data catalog. Not yet
+built in either repo: role-scoped execution and production observability. See the
+Solution Design Document for the full production architecture.
 
 ## Stack
 
